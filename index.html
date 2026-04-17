@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civic India | Premium Real Estate</title>
+    <meta name="description" content="Discover luxurious and premium real estate spaces with Civic India. Elevate your living experience today.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bxs-building-house'></i> Civic <span>India</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#properties" class="nav-link">Properties</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary nav-btn">Contact Us</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero_real_estate_1776415622602.png" alt="Luxury Mansion" id="parallax-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content reveal-up">
+            <h1 class="hero-title">Elevate Your Living Experience</h1>
+            <p class="hero-subtitle">Discover exclusive, premium real estate and meticulously crafted spaces by Civic India.</p>
+            
+            <div class="search-box">
+                <div class="search-field">
+                    <label>Location</label>
+                    <input type="text" placeholder="Mumbai, Delhi...">
+                </div>
+                <div class="search-field separator">
+                    <label>Property Type</label>
+                    <select>
+                        <option>Appartment</option>
+                        <option>Villa</option>
+                        <option>Penthouse</option>
+                        <option>Commercial</option>
+                    </select>
+                </div>
+                <div class="search-field separator">
+                    <label>Price Range</label>
+                    <select>
+                        <option>₹1Cr - ₹5Cr</option>
+                        <option>₹5Cr - ₹10Cr</option>
+                        <option>₹10Cr+</option>
+                    </select>
+                </div>
+                <button class="btn btn-accent btn-search"><i class='bx bx-search'></i> Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container section-grid">
+            <div class="about-text scroll-reveal left">
+                <h4 class="section-subtitle">Who We Are</h4>
+                <h2 class="section-title">Redefining the standard of luxury real estate in India.</h2>
+                <p>At Civic India, we believe that a home is more than just a place to live—it's a statement. With over two decades of experience, we curate unparalleled properties for discerning individuals who settle for nothing but the best.</p>
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <h3>15+</h3>
+                        <p>Years</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>1200+</h3>
+                        <p>Properties</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>98%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image scroll-reveal right">
+                <div class="img-wrapper">
+                    <img src="assets/city_apartment_1776415658440.png" alt="Luxury Interior">
+                    <div class="experience-badge">
+                        <span class="exp-number">Top</span>
+                        <span class="exp-text">Choice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties-section bg-light">
+        <div class="container">
+            <div class="section-header scroll-reveal up text-center" style="margin-bottom: 2rem;">
+                <h4 class="section-subtitle">Exclusive Listings</h4>
+                <h2 class="section-title">Discover Our Featured Properties</h2>
+            </div>
+            <div class="properties-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card scroll-reveal up delay-1">
+                    <div class="card-img-container">
+                        <img src="assets/luxury_villa_1776415640668.png" alt="The Palm Villa">
+                        <span class="badge">Featured</span>
+                        <div class="price-tag">₹8.5 Cr</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>The Palm Villa</h3>
+                        <p class="location"><i class='bx bx-map'></i> Alibaug, Maharashtra</p>
+                        <div class="amenities">
+                            <span><i class='bx bx-bed'></i> 5 Beds</span>
+                            <span><i class='bx bx-bath'></i> 6 Baths</span>
+                            <span><i class='bx bx-area'></i> 6500 sqft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline card-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card scroll-reveal up delay-2">
+                    <div class="card-img-container">
+                        <img src="assets/city_apartment_1776415658440.png" alt="Skyline Penthouse">
+                        <span class="badge sale">For Sale</span>
+                        <div class="price-tag">₹12.0 Cr</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Skyline Penthouse</h3>
+                        <p class="location"><i class='bx bx-map'></i> Worli, Mumbai</p>
+                        <div class="amenities">
+                            <span><i class='bx bx-bed'></i> 4 Beds</span>
+                            <span><i class='bx bx-bath'></i> 4 Baths</span>
+                            <span><i class='bx bx-area'></i> 4200 sqft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline card-btn">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card scroll-reveal up delay-3">
+                    <div class="card-img-container">
+                        <img src="assets/hero_real_estate_1776415622602.png" alt="The Grand Mansion">
+                        <span class="badge">Featured</span>
+                        <div class="price-tag">₹25.0 Cr</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>The Grand Mansion</h3>
+                        <p class="location"><i class='bx bx-map'></i> Lutyens, Delhi</p>
+                        <div class="amenities">
+                            <span><i class='bx bx-bed'></i> 7 Beds</span>
+                            <span><i class='bx bx-bath'></i> 8 Baths</span>
+                            <span><i class='bx bx-area'></i> 12000 sqft</span>
+                        </div>
+                        <a href="#" class="btn btn-outline card-btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhoods Section -->
+    <section id="neighborhoods" class="neighborhoods-section">
+        <div class="container border-top pt-5">
+            <div class="section-header scroll-reveal up text-center" style="margin-bottom: 2rem; padding-top: 3rem;">
+                <h4 class="section-subtitle">Prime Locations</h4>
+                <h2 class="section-title">Neighborhoods We Cover</h2>
+            </div>
+            <div class="neighborhoods-grid">
+                <div class="neighborhood-card scroll-reveal left delay-1">
+                    <img src="assets/mumbai_skyline_1776416339887.png" alt="Mumbai">
+                    <div class="neighborhood-overlay">
+                        <h3>Mumbai</h3>
+                        <p>250+ Premium Listings</p>
+                    </div>
+                </div>
+                <div class="neighborhood-card scroll-reveal up delay-2">
+                    <img src="assets/delhi_estate_1776416361818.png" alt="Delhi">
+                    <div class="neighborhood-overlay">
+                        <h3>New Delhi</h3>
+                        <p>180+ Luxury Estates</p>
+                    </div>
+                </div>
+                <div class="neighborhood-card scroll-reveal right delay-3">
+                    <img src="assets/bangalore_villa_1776416384989.png" alt="Bangalore">
+                    <div class="neighborhood-overlay">
+                        <h3>Bangalore</h3>
+                        <p>120+ Modern Villas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal up">
+                <h4 class="section-subtitle">Our Expertise</h4>
+                <h2 class="section-title">Why Choose Civic India</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal up delay-1">
+                    <div class="icon-box"><i class='bx bx-diamond'></i></div>
+                    <h3>Premium Selection</h3>
+                    <p>Handpicked properties meeting strict standards.</p>
+                </div>
+                <div class="service-card scroll-reveal up delay-2">
+                    <div class="icon-box"><i class='bx bx-shield-quarter'></i></div>
+                    <h3>Trusted Advisory</h3>
+                    <p>Transparent advice for your investments.</p>
+                </div>
+                <div class="service-card scroll-reveal up delay-3">
+                    <div class="icon-box"><i class='bx bx-key'></i></div>
+                    <h3>Seamless Process</h3>
+                    <p>Let us handle every detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section bg-light">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal up">
+                <h4 class="section-subtitle">Client Success</h4>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal up delay-1">
+                    <div class="quote-icon"><i class='bx bxs-quote-alt-left'></i></div>
+                    <p>"Civic India made finding our dream home in Mumbai an effortless and incredibly luxurious experience. Their attention to detail and honest advisory is unmatched."</p>
+                    <div class="client-info">
+                        <h4>Aarav Mehta</h4>
+                        <p>CEO, TechCorp</p>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal up delay-2">
+                    <div class="quote-icon"><i class='bx bxs-quote-alt-left'></i></div>
+                    <p>"The level of professionalism and the curated portfolio of properties they showed us in Delhi was simply world-class. Highly recommended."</p>
+                    <div class="client-info">
+                        <h4>Sarah Verma</h4>
+                        <p>Entrepreneur</p>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal up delay-3">
+                    <div class="quote-icon"><i class='bx bxs-quote-alt-left'></i></div>
+                    <p>"From the initial viewing to the final paperwork, the Civic India team seamlessly handled the entire process for our Bangalore villa."</p>
+                    <div class="client-info">
+                        <h4>Vikram Singh</h4>
+                        <p>Investor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section scroll-reveal scale">
+        <div class="container">
+            <div class="text-center newsletter-box">
+                <h2>Join the Inner Circle</h2>
+                <p>Subscribe to receive early access to off-market properties and luxury real estate insights.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-accent">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class='bx bxs-building-house'></i> Civic <span>India</span>
+                </a>
+                <p>Bringing unparalleled luxury to the Indian real estate market.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="contact-list">
+                    <li><i class='bx bx-map'></i> Civic Tower, BKC, Mumbai</li>
+                    <li><i class='bx bx-phone'></i> +91 98765 43210</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Civic India Real Estate. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
